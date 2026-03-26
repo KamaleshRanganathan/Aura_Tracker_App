@@ -1,0 +1,5 @@
+{
+  "name": "Aura",
+  "description": "Gamified daily task planner PWA",
+  "requestFramePermissions": ["notifications"]
+}
